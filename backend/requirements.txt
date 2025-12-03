@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+google-generativeai
+feedparser
+requests
+pydantic
+python-multipart
+python-dotenv
+sentence-transformers
+chromadb
+numpy
+scikit-learn
+beautifulsoup4
+lxml
+aiohttp
+sqlalchemy
+aiosqlite
